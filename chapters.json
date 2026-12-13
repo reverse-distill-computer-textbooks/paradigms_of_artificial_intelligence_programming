@@ -1,0 +1,137 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Getting fluent in symbolic evaluation",
+    "part": "I. Common Lisp"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. Separating a grammar from its consumers",
+    "part": "I. Common Lisp"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Building robust Common Lisp programs",
+    "part": "I. Common Lisp"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Testing the limits of a general planner",
+    "part": "II. Early AI programs"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Matching conversation patterns without mistaking them for understanding",
+    "part": "II. Early AI programs"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Extracting reusable reasoning tools",
+    "part": "II. Early AI programs"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7. From a sentence to an algebra problem",
+    "part": "II. Early AI programs"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8. Rewrite expressions without losing their meaning",
+    "part": "II. Early AI programs"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9. Remove repeated work before tuning loops",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10. Tune the hot path without hiding assumptions",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11. Run a logic program by trying proofs",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12. Compile proof search without dropping alternatives",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13. Organize behavior with objects and multiple dispatch",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14. Designing representations for a reasoner",
+    "part": "III. Tools and techniques"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15. Canonical forms for symbolic algebra",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16. What historical expert systems were built from",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17. Constraint networks for ambiguous drawings",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18. Building and measuring an Othello searcher",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19. From phrase structure to semantic choices",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20. Grammars that pass information through a parse",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21. Designing a larger grammar without losing control",
+    "part": "IV. Advanced AI programs"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22. Understanding Scheme by evaluating it",
+    "part": "V. The rest of Lisp"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23. Translating Lisp to a small machine",
+    "part": "V. The rest of Lisp"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24. Common Lisp facilities that shape real programs",
+    "part": "V. The rest of Lisp"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25. Debugging from the observed behavior",
+    "part": "V. The rest of Lisp"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "Appendix. Finding and identifying the source code",
+    "part": "Appendix"
+  }
+]
